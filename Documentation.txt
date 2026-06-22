@@ -1,0 +1,82 @@
+PERSONAL PORTFOLIO SITE
+
+Prompt 1:
+I am building a landing page for personal portfolio site of AUGUSTINE EZENWATA NJOKU. I want you to use Tailwind CSS build a well responsive landing page for me.
+
+Prompt 2:
+Create a menu bar on the top of the landing page. Add my picture on the top-left hand side of the menu bar as logo and put my name beside the logo. Include the following Home, biography, education, skills and projects that point to each section on the main page. 
+
+Prompt 3:
+Create a hero section and partition it into two. Let left-side of the hero section contain a text that says good about me and a link to download my resume, while the right-hand side will contain my image. 
+
+Prompt 3:
+On the main section, Create a biography section and partition it into two. Let one side contain my biography: state of origin as Enugu state, Local Government of origin: Aninri, place of birth: Ezeukwu, Abia State, 
+
+Prompt 4:
+Below the main section, create 4 cards for my Education: I attended Obinagu Central School between 1995-2001, Unity Secondary school Isiaka between 2001 – 2007, Vocational skill at Hardee Computer Training Institute Aba between 2009-2010, and Tertiary Education at Federal Polytechnic Oko Anambra State between 2012-2017.
+
+Prompt 5:
+Create card for my skills section; the skills are computer Application Packages, computer maintenance, OOJava, HTML, Vanilla CSS, Tailwind CSS and Business skills. Add the icon for each skill. Make it responsive.
+
+Prompt 6:
+Also create a card for project completed to include building a personal portfolio site using HTML, building a personal portfolio site using CSS and building a website for business advert using Vanilla CSS.
+Prompt 7:
+Create a form with Name, address, Phone number, Email and a Message box
+
+Prompt 8:
+Create a footer with all the social media links. Let the header and footer be sticky
+
+
+CLASSIFICATION
+1.0	MENU BAR 
+1.1	Logo 
+1.2	Name 
+1.3	Nav links 
+1.3.1	Home 
+1.3.2	Biography
+1.3.3	Education 
+1.3.4	Skills 
+1.3.5	Project 
+1.3.6	Contact
+
+2.0	HERO SECTION 
+2.1	Welcome Message 
+2.2	Brief description about me 
+2.3	Download button 
+2.4	My image 
+
+3.0	BIOGRAPHY SECTION 
+3.1	Personal information 
+3.2	A descriptive information of about me
+3.3	My picture
+ 
+4.0	EDUCATION SECTION 
+4.1	Primary School 
+4.2	Secondary School
+4.3	Vocational Skill 
+4.4	Tertiary Education 
+
+5.0	SKILLS SECTION 
+5.1	Computer Packages 
+5.2	Computer Maintenance 
+5.3	OOjava 
+5.4	HTML
+5.5	Vanilla CSS
+5.6	Tailwind CSS
+5.7	Business Skills 
+
+6.0	PROJECT SECTION 
+6.1	Personal Portfolio site using HTML 
+6.2	Personal Portfolio Site Using Vanilla CSS 
+6.3	Advert site Using Vanilla CSS
+
+7.0	CONTACT SECTION
+7.1	Name 
+7.2	Address 
+7.3	Phone Number 
+7.4	Email 
+7.5	Message 
+
+8.0	FOOTER SECTION 
+8.1	Copyright
+8.2	Social Media Links 
